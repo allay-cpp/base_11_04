@@ -1,7 +1,7 @@
 #pragma once
 #include "Shape.h"
 
-class Quadrilateral : public Geometry::Shape
+class Quadrilateral : public Shape
 {
 private:
 	int a;

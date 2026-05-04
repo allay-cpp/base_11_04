@@ -3,14 +3,16 @@
 
 #include "Shape.h"
 #include "Triangle.h"
-#include "Quadrilateral.h"
 #include "Right_angled_tri.h"
 #include "Isosceles_tri.h"
 #include "Equilateral_tri.h"
+#include "Quadrilateral.h"
+#include "Rectangle.h"
+#include "Parallelogram.h"
 #include "Square.h"
 #include "Rhomb.h"
 
-static void print_info(Geometry::Shape* shape) 
+static void print_info(Shape* shape)
 {
 	shape->print_info();
 }

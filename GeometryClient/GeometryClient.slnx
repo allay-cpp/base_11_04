@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="GeometryClient.vcxproj" Id="83a10f18-98e8-4cac-833e-9d6cb563f2af" />
+</Solution>

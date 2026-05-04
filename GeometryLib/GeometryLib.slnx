@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="GeometryLib/GeometryLib.vcxproj" Id="6dfe03a4-30a1-4e9e-be17-8b4d5385c24f" />
+  <Project Path="GeometryLib.vcxproj" Id="d84e258e-4d3a-41fb-a5fc-211a2fc44598" />
 </Solution>

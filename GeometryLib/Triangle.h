@@ -2,7 +2,7 @@
 #include"Shape.h"
 
 
-class Triangle : public Geometry::Shape
+class Triangle : public Shape
 {
 private:
 	int a;
@@ -25,4 +25,3 @@ protected:
 	int get_B() const;
 	int get_C() const;
 };
-#pragma once
