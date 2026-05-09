@@ -2,7 +2,7 @@
 #include <string>
 #include <iostream>
 
-#ifdef GEOMETRYLIBRARY_EXPORTS
+#ifdef GEOMETRYLIB_EXPORTS
 #define GEOMETRYLIBRARY_API __declspec(dllexport)
 #else
 #define GEOMETRYLIBRARY_API __declspec(dllimport)
